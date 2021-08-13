@@ -1,5 +1,5 @@
 | Interaction | Saga |
-|---|---|---|
+|---|---|
 | Sync | No |
 | Sync | Yes |
 | Async | No |
