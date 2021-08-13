@@ -11,9 +11,11 @@
 - Each request fails with low probability
 - Each server downs intermittently
 
-## Other patterns
+## TODO
 
 - One-to-many interactions
+- Monitoring
+- Kubernetes
 
 # Ref.
 
