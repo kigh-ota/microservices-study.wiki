@@ -14,6 +14,8 @@
 ## TODO
 
 - 🏃‍♂️Try various frameworks
+- Synchronous interactions with saga pattern
+- Asynchronous interactions with transactional outbox pattern
 - One-to-many interactions
 - Monitoring
 - Kubernetes
