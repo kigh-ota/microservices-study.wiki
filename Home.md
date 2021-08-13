@@ -13,6 +13,7 @@
 
 ## TODO
 
+- 🏃‍♂️Try various frameworks
 - One-to-many interactions
 - Monitoring
 - Kubernetes
