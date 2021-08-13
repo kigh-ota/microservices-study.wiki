@@ -5,14 +5,15 @@
 | Async | No |
 | Async | Yes |
 
-- Synchronous interactions, without saga pattern
-- Asynchronous interactions (using message brokers)
 
-
-Artificial errors
+## Artificial errors
 
 - Each request fails with low probability
 - Each server downs intermittently
+
+## Other patterns
+
+- One-to-many interactions
 
 # Ref.
 
