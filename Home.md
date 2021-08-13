@@ -1,9 +1,9 @@
-| Interaction | Saga |
-|---|---|
-| Sync | No |
-| Sync | Yes |
-| Async | No |
-| Async | Yes |
+| Interaction | Saga | |
+|---|---|---|
+| Sync | No |🏃‍♂️|
+| Sync | Yes | |
+| Async | No | |
+| Async | Yes | |
 
 
 ## Artificial errors
