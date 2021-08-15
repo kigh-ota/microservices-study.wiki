@@ -13,14 +13,14 @@
 
 ## TODO
 
-- [ ] 🏃‍♂️Try various frameworks
-- [x] add artificial latency
-- [ ] add third-service
-- [ ] Synchronous interactions with saga pattern
-- [ ] Asynchronous interactions with transactional outbox pattern
-- [ ] One-to-many interactions
-- [ ] Monitoring
-- [ ] Kubernetes
+- ✅Try various frameworks
+- ✅add artificial latency
+- ✅add third-service
+- Synchronous interactions with saga pattern
+- Asynchronous interactions with transactional outbox pattern
+- One-to-many interactions
+- Monitoring
+- Kubernetes
 
 # Ref.
 
