@@ -14,7 +14,7 @@
 ## TODO
 
 - [ ] 🏃‍♂️Try various frameworks
-- [ ] add artificial latency
+- [x] add artificial latency
 - [ ] add third-service
 - [ ] Synchronous interactions with saga pattern
 - [ ] Asynchronous interactions with transactional outbox pattern
