@@ -1,7 +1,7 @@
 | Interaction | Saga | |
 |---|---|---|
-| Sync | No |🏃‍♂️|
-| Sync | Yes | |
+| Sync | No |✅|
+| Sync | Yes |-|
 | Async | No | |
 | Async | Yes | |
 
@@ -17,9 +17,20 @@
 - ✅add artificial latency
 - ✅add third-service
 - [Messaging](https://microservices.io/patterns/communication-style/messaging.html) instead of synchronous communication
+  - Run a message broker
+  - first/second-service: Send a message to the queue instead of calling API
+    - (rollback causes inconsistency)
+  - second/third-service: Consume messages on the queue
 - [Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html)
-- [Saga](https://microservices.io/patterns/data/saga.html)
+  - first/second-service: Create outbox table
+  - first/second-service: Insert a row to outbox instead of sending a message
+  - first/second-service: Set up a message relay
+  - (This prevents inconsistency in case of rollback)
+- [Saga](https://microservices.io/patterns/data/saga.html): prevents inconsistency in case of failure in second/third-service
+  - compensating transactions
+  - choreography-based or orchestration-based?
 - Other microservice patterns
+  - CQRS?
 - One-to-many interactions
 - Monitoring
 - Kubernetes
