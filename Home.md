@@ -16,7 +16,7 @@
 - ✅Try various frameworks
 - ✅add artificial latency
 - ✅add third-service
-- [Messaging](https://microservices.io/patterns/communication-style/messaging.html)
+- [Messaging](https://microservices.io/patterns/communication-style/messaging.html) instead of synchronous communication
 - [Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html)
 - [Saga](https://microservices.io/patterns/data/saga.html)
 - Other microservice patterns
