@@ -8,7 +8,7 @@
 
 ## Simulated errors
 
-- Each request fails with low probability
+- ✅Each request fails with low probability
   - e.g. validation errors, troubles in a dependent service
 - Each server downs intermittently
   - e.g. incidents
