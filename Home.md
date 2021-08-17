@@ -6,10 +6,12 @@
 | Async | Yes | |
 
 
-## Artificial errors
+## Simulated errors
 
 - Each request fails with low probability
+  - e.g. validation errors, troubles in a dependent service
 - Each server downs intermittently
+  - e.g. incidents
 
 ## TODO
 
@@ -17,7 +19,7 @@
 - ✅add artificial latency
 - ✅add third-service
 - [Messaging](https://microservices.io/patterns/communication-style/messaging.html) instead of synchronous communication
-  - Run a message broker
+  - Spin up a message broker
   - first/second-service: Send a message to the queue instead of calling API
     - (rollback causes inconsistency)
   - second/third-service: Consume messages on the queue
