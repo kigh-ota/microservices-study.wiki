@@ -16,8 +16,10 @@
 - ✅Try various frameworks
 - ✅add artificial latency
 - ✅add third-service
-- Synchronous interactions with saga pattern
-- Asynchronous interactions with transactional outbox pattern
+- [Messaging](https://microservices.io/patterns/communication-style/messaging.html)
+- [Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html)
+- [Saga](https://microservices.io/patterns/data/saga.html)
+- Other microservice patterns
 - One-to-many interactions
 - Monitoring
 - Kubernetes
