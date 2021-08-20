@@ -2,7 +2,7 @@
 |---|---|---|
 | Sync | No |✅|
 | Sync | Yes |-|
-| Async | No | |
+| Async | No |🏃‍♂️|
 | Async | Yes | |
 
 
@@ -18,11 +18,11 @@
 - ✅Try various frameworks
 - ✅add artificial latency
 - ✅add third-service
-- [Messaging](https://microservices.io/patterns/communication-style/messaging.html) instead of synchronous communication
-  - Spin up a message broker
-  - first/second-service: Send a message to the queue instead of calling API
-    - (rollback causes inconsistency)
-  - second/third-service: Consume messages on the queue
+- 🏃‍♂️[Messaging](https://microservices.io/patterns/communication-style/messaging.html) instead of synchronous communication
+  - ✅Spin up a message broker
+  - ✅first/second-service: Send a message to the queue instead of calling API
+    - (rollback causes inconsistency: Producer has no row; Consumer has a row)
+  - 🏃‍♂️second/third-service: Consume messages on the queue
 - [Transactional outbox](https://microservices.io/patterns/data/transactional-outbox.html): prevents publishing a message in case of rollback
   - first/second-service: Create outbox table
   - first/second-service: Insert a row to outbox instead of sending a message
