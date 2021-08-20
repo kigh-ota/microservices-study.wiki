@@ -10,6 +10,7 @@
 
 - ✅Each request fails with low probability
   - e.g. validation errors, troubles in a dependent service
+  - causes inconsistency
 - Each server downs intermittently
   - e.g. incidents
 
